@@ -1,0 +1,247 @@
+# Methods
+
+```{=html}
+<!--
+WHAT GOES HERE (Methods row, 55 points, the largest row)
+
+Another researcher should be able to repeat your study from this section alone. Write it as
+what you DID. Paste and revise from your Research Proposal, Extended Codebook and Reliability
+Protocol, and Sampling Plan and Pilot.
+
+Methods cannot reach full credit without all three transparency markers: Data Provenance,
+Reliability, and Pre-registration and Departures. Each has its own heading below.
+-->
+```
+
+## Unit of Analysis
+
+The study includes two separate units of analysis. Athlete media interview videos, collected through the team's YouTube, are coded based on the athlete's response to a media professional's question. This means the only codable element of the video is the athletes responses. There should be one coded value per response. This unit is coding for two separate variables based on the athletes verbal and bodily responses to questions. This does not include interviewer's questions, teammate interruptions, or any other person's added response to the player being analyzed. Because of the limited time of the study, the athlete with the longest post-game interview after each game will be the athlete analyzed in the study. 
+
+The responses to each teams' X "final score" post will be the second unit to be analyzed. Each team posts on X a "final score" post. The study will collect responses to the post to attempt to code parasocial interactions from fans. This means the text responses within one author's response will be coded for connection and/or commands with parasocial behavior to a specific player or the team. This will not include quoted X posts, links, images, or replies to other authors in the reply section. The coder is using content-analysis for two separate variables based on an author's connection and/or command in their X response to a team's "final score" post.
+
+## Population, Frame, and Sample
+
+Using content analysis, a single-guided coder will analyze two separate NHL hockey teams and two separate units of analysis. The codebook presents a purposed guide for the study that uses PSI for content analysis of professional hockey athletes during their post-game interviews and fan comments on social media. The study will use content analysis of post-game interviews on two different NHL teams' (the Toronto Maple Leafs and the Buffalo Sabres) YouTube Channels. In addition, the study will collect post responses to each teams "final score post" on X, then using content analysis look for parasocial interactions posted in only the response by fans. All analyzed content will be collected between the dates of October 12 to October 31, 2026. 
+
+The sample will include the post-game interviews and X posts collected for games played by the Toronto Maple Leafs and Buffalo Sabres between October 12 through October 31, 2026. This would equate to ten games for Toronto and nine games for the Buffalo. This means there will be 19 athlete interviews for the total sample and 19 posts to collect from. The sample will select the player with the longest interview time for each game from each team, and will select 8 random comments from each "final score" post made by each teams. This should mean the sample will be 152 X replies and 19 athlete video interviews. Each X reply should be analyzed for an estimated 45 seconds and each minute of video time should be analyzed for an estimated 180 seconds. 
+
+```{=html}
+<!--
+Write or paste here: the population, the sampling frame, the sampling method, and the corpus
+size with the reason it is large enough.
+-->
+```
+
+## Data Provenance
+
+I used both simple random sampling and purpose sampling for the two different unites. I'll pull eight random replies from each post. This will let me yield about 152 total replies between both teams' 19 posts. I intend to pull at least 70 replies for each team throughout the designated October timeframe. The purpose is to give every reply a chance to be picked. Stratified random sampling would not provide a reasonable demonstration of testing type of influence parasocial interactions have in the reply section of the post. By randomly selecting replies, it will allow for testing the amount of parasocial interaction through.  
+
+For the video unit, this will be purpose sampling. Each team posts 2-3 player interviews after every game. This study will take the longest player interview as the frame of the study to provide the most codable material. My frame will include about 61 minutes of interview runtime. The unit is each player response which should cut down this time to about 40 minutes, 20 minutes per team. 
+
+This design lets me code the bodily and verbal responses to look for socially inviting behavior and the types of behavior that encourages parasocial interactions, then to look at a random collection of comments and draw the parasocial interactions. This will allow me to test H1 that more socially inviting behaviors such as smiling and honest responses can appear together with parasocial interactions in fans replies to the team or players on social media. This will not let me estimate a direct relationship between the two. I cannot test if one will influence the other. The simple random sample allows for a more broad detection of amount of parasocial interaction but does potentially impact the specifics of comments being sought.  
+
+**Size: the justification**  
+
+My size justification is resource and time limit. A more influential study would likely look at one or two teams throughout an entire season or more teams in a bigger timeframe. Because of the time sensitivity for the projects submission, and limited resources available this study is set at a smaller scale. The main limit is the coding time. I am only one coder with an expectation of about four hours.  
+
+Linking socially inviting behaviors to parasocial interaction would have to be demonstrated through the video interview replies before justifying the replies together as a whole dataset. An important variable to justify this will be the verbal addressing. If the interviews show high verbal responses should demonstrate the ability to analyze 152 replies. Similarly, the sight of replies that directly relate to players will show justification of analyzing the whole dataset. 
+
+**Size: the time calibration**  
+
+I timed the first 28 X replies and 4 minutes of interview time (which will be split in half designated to each team 7 X replies per team and 2 minutes of interview time per team). This will be 45 seconds per reply with four variables. Coding the 28 replies on this codebook during the pilot took about 12 minutes and coding the 8 minutes of interview time took about 30 minutes. 
+
+I timed 8 minutes of interview time, which took me about a half hour to code while dedicating 180 seconds per minute to coding. Given my data set having 61 minutes of interview time (with about 40 minutes of actually codable responses) The estimated actual coding time is just about 2 hours, which should help meet the floor. 
+
+I timed coding 28 X replies, which took about 21 minutes to code while dedicating 45 seconds per post to coding. Given my data set having 152 replies. The estimated actual coding time is just about 2 hours, which should help meet the floor. 
+
+The total time of the pilot took about 42 minutes in total to code 8 minutes in interview and 14 X replies. The estimated time of the entire dataset will be about 4 hours in total. 
+
+**Date range and filters**  
+
+1.  Posted from October 12 to October 31, 2026 
+
+2.  Language in English, no gifs, images included 
+
+3.  Posts are replies to either Toronto or Buffalo “final score” post 
+
+4.  Of tweet identical text, lowest ID kept 
+
+```{=html}
+<!--
+Transparency marker 1. Write or paste here: the source of the material, the date range it
+covers, what you excluded, and why.
+-->
+```
+
+## The Codebook
+
+The codebook was self-built using prior research as a guide to have variables prepared for the purpose of this study. The codebook was tested on a pilot and adjusted before being frozen. Adjustments included a clarification of identity for connection (coaches and general managers - fall under team reporting) and also clarifications of coding non-listed or non-responses as 0s for the sake of the study. The full codebook is located in Appendix A.
+
+**Bodily Addressing** 
+
+For data collected from video interviews, analyze how athletes want to be perceived in their professional presentation to fans after a games. This presentation demonstrates how athletes want fans to think of them in a setting that shows their character (Josef & Merunková, 2019). The variable looks at how players, non-verbally, address media. Elements of the variable include facial expressions, eye-contact, and overall appearance (Hartmann & Goldhoorn, 2011). Hartmann & Goldhoorn also considers attractiveness as an element (2011). My own definition will lean primarily on the facial expressions of athletes, hand gestures that present perceived emotions, eye-contact, and body language. 
+
+**Verbal Addressing** 
+
+Again with the video content analysis, the importance of this variable goes back to how athletes present themselves with the desire of fans in mind of their presentation. This presentation demonstrates how athletes want fans to think of them in a setting that shows their character (Josef & Merunková, 2019). Similarly to the last variable, Hartmann & Goldhoorn present the concept that what is verbally said can inspire potential parasocial interactions from mass audiences (2011). Therefore, assessing what is verbally addressed by athletes could determine influence for parasocial interactions from fans. My definition of verbally addressing would be specific joking, accountability, appreciative, and candor phrases do athletes say in order to build the presentation through these media encounters.
+
+**Connection** 
+
+The concept of connection is examining how commentors relate to either the team or the specific athlete as a whole, which will be an important element of parasocial interactions. Stavros et al (2014) establishes that fans are connected to the athletes organizations and athletes through prior established motivations such as self-determined desires for hope, passion, comradery, and esteem. These in combination such as identifiers like "we" or "our" team demonstrate connection. It establishes that fans identify as connected Chen & Kwak establish fan identification as a key element of parasocial causation (2026). My definition of connection aligns with this for this study, and I will be looking for identifiers within the comments section of a post-game final score on X. 
+
+**Command** 
+
+Of the studies collected for this this research, this variable stands similarly with the mentioned points from Stavros et al (2014) and Chen & Kwak (2026) relating to fan identity in relation to the team or players. However, an added a layer for examination that will identify the extent of parasocial behavior from fans. The variable of command establishes if a fan expects some level of changed outcome from their comment. This demonstrates the relational value they feel they have with the organization or athlete to the extent that they feel their comment will be read and heard, resulting in changed behavior from the team or player. 
+
+```{=html}
+<!--
+Write or paste here: how the codebook was built, and each variable in a sentence or two.
+The full codebook is in appendix-codebook.qmd: "The full codebook is in Appendix A."
+-->
+```
+
+## Preparing the Data
+
+Video data was collected from both Toronto Maple Leafs and Buffalo Sabres YouTube channels. The videos were downloaded, then all files were placed in a Premier Pro file and coded outside of YouTube platform. The coding was done by hand in a Microsoft Excel sheet. Each response from the player was coded for bodily and verbal addressing. Any responses cut off in the video were disregarded, and any questions or interruptions from the media were not included either.
+
+X data was scraped from the "final score" posts of each team. Each post had 50 random replies scrapped then placed in a .csv file and coded in Microsoft Excel. Eight random replies were coded for each post. Replies that included media, random symbols or undecipherable text were thrown out and then the next random response was examined.
+
+## Reliability
+
+**Items coded**  
+
+I coded 28 X replies and 2 video interviews using the codebook. The video interviews provided 13 codable responses from players. 
+
+**The stability figure**  
+
+This is intracoder reliability or stability: both passes are mine to figure out how consistently I apply the codebook over time, not agreement between coders. I coded all 28 X replies and videos on 11-04 and recoded them on 11-08 more than 48 hours later, 
+
+I will be using Cohen's Kappa as a reliability test of if the small sample collection is reliable. I intend to code at least 10 percent of the gathered data which would be an estimated 14 X post responses and 4 minutes of video content at least 48 hours after the original coding. This re-coded data set will be reloaded into R in a file named codebook/stability-plan.md and previous data sets of the original corpus will be hidden during the re-coding phase. The statistic alone is weaker than a two-coder agreement because of the my limited ability to catch a code I make on two passes whereas two coders may make different marks between them. A variable is considered acceptable at 0.6 or higher or higher. There is a limitation of single-coder impact.
+
++-------------------+-----------------------+---------------------+
+|                   |                       |                     |
++===================+=======================+=====================+
+| **VARIABLE**      | **PASSES AGREE**      | **COHEN'S KAPPA**   |
++-------------------+-----------------------+---------------------+
+| Bodily Addressing | 8/13 - 61.5%          | - For Toronto 0.077 |
+|                   |                       |                     |
+|                   | - For Toronto 2/6     | <!-- -->            |
+|                   |                       |                     |
+|                   | <!-- -->              | - For Buffalo 0.788 |
+|                   |                       |                     |
+|                   | - For Buffalo 6/7     |                     |
++-------------------+-----------------------+---------------------+
+| Verbal Addressing | 11/13 - 84.6%         | - For Toronto 0.786 |
+|                   |                       |                     |
+|                   | - For Toronto 5/6     | <!-- -->            |
+|                   |                       |                     |
+|                   | <!-- -->              | - For Buffalo 0.576 |
+|                   |                       |                     |
+|                   | - For Buffalo 6/7     |                     |
++-------------------+-----------------------+---------------------+
+| Connection        | 23/28 - 82.1%         | - For Toronto 0.889 |
+|                   |                       |                     |
+| - For Toronto     | - For Toronto (10/14) | <!-- -->            |
+|                   |                       |                     |
+| <!-- -->          | <!-- -->              | - For Buffalo 0.559 |
+|                   |                       |                     |
+| - For Buffalo     | - For Buffalo (13/14) |                     |
++-------------------+-----------------------+---------------------+
+| Command           | 27/28 - 96.4%         | - For Toronto 1.000 |
+|                   |                       |                     |
+| - For Toronto     | - For Toronto (13/14) | <!-- -->            |
+|                   |                       |                     |
+| <!-- -->          | <!-- -->              | - For Buffalo 0.837 |
+|                   |                       |                     |
+| - For Buffalo     | - For Buffalo (14/14) |                     |
++-------------------+-----------------------+---------------------+
+
+**Reflection of Pilot** 
+
+After completing the pilot a few minor changes will be necessary for completing the project to have reliable data presented. The major concerns with the study were related to bodily addressing and connection. Some of the Codebooks rules or edge case decisions made how to code unclear. The intention was to assign as many incidents of a category; however, this messed with the coding of the study. 
+
+Now, the study will simply acknowledge if there is multiple categories by a designated code (introduced through revised edge-case rules). There was also issue with which category to assign, which hopefully will be fixed through the new revisions as well. After testing the new case-rules, I found coding to be easier and more reflective of the other variables Kappa number. This is not to say that random chance isn't impossible; however, measures of time breaks, following decisions rules should have helped prevent random response patterns. 
+
+The hope is with these revisions the Codebook will be strong enough for the study's data set. The estimated timeframe to complete the coding of the project is 4 hours. 
+
+```{=html}
+<!--
+Transparency marker 2. Write or paste here, from your pilot re-code (there is no second
+re-code): the statistic, its value, the procedure, the threshold you set, and one sentence
+naming the single-coder limitation as such.
+-->
+```
+
+## Pre-registration and Departures
+
+**Edge-Cases** 
+
+Edge Case 1 (for both verbal and bodily addressing) 
+
+Players showed no labeled verbal (joke, appreciation, accountability, or candor) or bodily (eye-contact, hand movement, facial expression, or posture) that was worthy of codable variable.  
+
+Anthony Stolarz looked at ground, no facial response, hand movement, posture of note. This was coded as 0 for bodily responses. 
+
+Marked as 0 or no code 
+
+No change made to Edge case. 
+
+Edge Case 4 (for bodily) Case 3 (for verbal) 
+
+Potential for non-reactive bodily addressing. Seemingly unresponsive through physical representation. Would be coded 2 (not socially inviting) 
+
+Several Examples. Both Anthony Stolarz and Beck Malenstyn answered a question with any of the four categories present. These were coded as 0 for non-responses and marked 2 for not socially inviting 
+
+Minor changes – adds edge case rule built similarly for bodily (case 4) to verbal addressing (now verbal addressing case one) reflected in CHANGE C 
+
+**Revisions**  
+
+A change to decision rule and edge rule for bodily and verbal responses: 
+
+CHANGE A 
+
+BEFORE:  
+
+Decision rule - If the response of the player fits into two categories code both. Ex: player smiles while looking reporter in the eyes, then code both for bodily addressing as (1) smiling and (3) direct eye-contact). 
+
+AFTER: 
+
+Decision rule – If a single codable response of the player fits into two categories deeming the response socially inviting, code 5 as means to say there are two defining (bodily or verbal response) then code as one. 
+
+CHANGE B 
+
+BEFORE: 
+
+Edge rule - Issues of if bodily addressing's are socially inviting but not listed could prove to be a  other factor . These could be coded as 5 under socially inviting cases that contain a catch all for other instances (example: hugging someone) 
+
+AFTER: 
+
+Edge case – If unlisted bodily/verbal addressing leave uncoded, do not code as 5. Removed Edge case rule  
+
+CHANGE C 
+
+BEFORE: 
+
+NO edge case rule for verbal responses that do not fit verbal categories. 
+
+AFTER: 
+
+NOW edge case 1 for verbal responses: Issues of if certain verbal addressing's do not contain verbal categories presented. If coder does not feel a category is present these could be coded as 0 under socially inviting for “Unintended verbal address” 
+
+CHANGE D 
+
+BEFORE: 
+
+NO clear ruling for comments addressing GM/coaches 
+
+AFTER: 
+
+Decision rule: If comment references GM/coaches this should be coded as connection to team, not any specific player. 
+
+```{=html}
+<!--
+Transparency marker 3. Write or paste here: the dated pre-registration file in your project
+repository, cited by its path and its commit, and every place your study departed from it,
+each with its reason.
+-->
+```

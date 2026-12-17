@@ -1,0 +1,372 @@
+# Results
+
+```{=html}
+<!--
+WHAT GOES HERE (Results row, 40 points)
+
+Report what you found without saying what it means. The meaning goes in the Discussion.
+The rubric looks for:
+- descriptive statistics for every coded variable,
+- one inferential test per research question, each with its effect size, confidence interval,
+  and power statistics,
+- one robustness or alternative-specification check,
+- at least two figures and one table, each numbered, with a caption, with alt text for the
+  figures, and named in your text by number ("Figure 3.1 shows ...").
+
+HOW TO PASTE CODE
+1. Copy a chunk from your worksheet: from its first line, three backticks and {r}, down to its
+   closing three backticks.
+2. Paste it under the heading where its output belongs.
+3. To see the result, render the paper (README.md, Step 6).
+
+The setup chunk just below loads the packages for this whole file. Paste the line from your
+worksheet that reads your data file into it, under the library() lines. Your worksheet's
+line works here unchanged, because code in this paper runs from your workspace's top folder.
+-->
+```
+
+```{r}
+#| label: setup
+#| include: false
+library(tidyverse)
+library(v2v)
+```
+
+```{r}
+# ---- Load the tidyverse, the course package, and your saved tables ----
+# Print big numbers in full (20000000, not 2e+07) for the rest of this session. Very small
+# p-values still print the usual way (< 2e-16), so test results look like the course pages.
+options(scipen = 10)
+
+# Read every table in the file back under the name it was saved with. A table you already
+# have with the same name is replaced. verbose = TRUE prints the names that came back.
+load("data/my-tables2.RData", verbose = TRUE)
+```
+
+```{r}
+interview_data <- bind_rows(
+  Buffalo = buffalo_interview_data,
+  Toronto = toronto_interview_data,
+  .id = "team"
+)
+
+x_replies <- bind_rows(
+  Buffalo = buffalo_x_replies,
+  Toronto = toronto_x_replies
+  .id = "team"
+)
+`
+
+## Descriptive Statistics
+
+buffalo_x_replies %>%
+  count(command)
+
+toronto_x_replies %>%
+  count(command)
+
+buffalo_x_replies %>%
+  count(connection)
+
+toronto_x_replies %>%
+  count(connection)
+
+buffalo_interview_data %>%
+  count(verbal_addressing)
+
+toronto_interview_data %>%
+  count(verbal_addressing)
+
+buffalo_interview_data %>%
+  count(bodily_addressing)
+
+toronto_interview_data %>%
+  count(bodily_addressing)
+```
+
+```{=html}
+<!--
+Write here: the counts or averages for every variable you coded, in sentences.
+
+THE TABLE. Paste the chunk that makes your table, then add two lines at the top of the chunk,
+right under its first line. Then type  %>%  at the end of its last line, and add one more line
+under it:  knitr::kable()  so it prints as a table. The two lines at the top, which you change
+to fit your table:
+#| label: tbl-counts
+#| tbl-cap: "How often each code appeared."
+The label must start with tbl- . In your text, write @tbl-counts and the rendered paper
+shows the table's number, such as "Table 3.1", as a link.
+-->
+```
+
+## Figures
+
+```{r}
+interview_data %>%
+  filter(!is.na(bodily_addressing)) %>%
+  ggplot(aes(x = bodily_addressing)) +
+  geom_histogram(bins = 30) +
+  # Write the counts with commas (12,000), not 12000.
+  scale_y_continuous(labels = scales::label_comma()) +
+  labs(
+    title = "Bodily Responses",
+    x = "Coded Bodily Responses",
+    y = "Number of Bodily Responses",
+    alt = "This chart shows the number of types of bodily responses recorded between the Toronto Maple Leafs and Buffalo Sabres 19 interviews examined."
+  ) +
+  v2v::theme_v2v()
+
+# Save the chart to a picture file in your figures folder.
+dir.create("figures", showWarnings = FALSE)
+ggsave("figures/bodily-addressing-histogram.png", width = 7, height = 5)
+```
+
+```{r}
+interview_data %>%
+  filter(!is.na(verbal_addressing)) %>%
+  ggplot(aes(x = verbal_addressing)) +
+  geom_histogram(bins = 30) +
+  # Write the counts with commas (12,000), not 12000.
+  scale_y_continuous(labels = scales::label_comma()) +
+  labs(
+    title = "Verbal Responses",
+    x = "Coded Verbal Responses",
+    y = "Number of Verbal Responses",
+    alt = "This chart shows the distribution of coded verbal responses beteween the Toronto Maple Leafs and the Buffalo Sabres. The x-axis shows the coded verbal responses, and the y-axis shows the number of verbal responses."
+  ) +
+  v2v::theme_v2v()
+
+# Save the chart to a picture file in your figures folder.
+dir.create("figures", showWarnings = FALSE)
+ggsave("figures/verbal-addressing-histogram.png", width = 7, height = 5)
+```
+
+```{r}
+x_replies %>%
+  filter(!is.na(connection)) %>%
+  ggplot(aes(x = connection)) +
+  geom_histogram(bins = 30) +
+  # Write the counts with commas (12,000), not 12000.
+  scale_y_continuous(labels = scales::label_comma()) +
+  labs(
+    title = "Connection from Fan X Responses",
+    x = "Coded Connection Responses",
+    y = "Number of Connection Responses",
+    alt = "This chart shows the number of different connection types in X replies from fans to both the Toronto Maple Leafs and the Buffalo Sabres."
+  ) +
+  v2v::theme_v2v()
+
+# Save the chart to a picture file in your figures folder.
+dir.create("figures", showWarnings = FALSE)
+ggsave("figures/connection-histogram.png", width = 7, height = 5)
+```
+
+```{r}
+x_replies %>%
+  filter(!is.na(command)) %>%
+  ggplot(aes(x = command)) +
+  geom_histogram(bins = 30) +
+  # Write the counts with commas (12,000), not 12000.
+  scale_y_continuous(labels = scales::label_comma()) +
+  labs(
+    title = "Command from Fan X Responses",
+    x = "Coded Command Responses",
+    y = "Number of Command Responses",
+    alt = "This chart shows the number of different command types in X replies from fans to both the Toronto Maple Leafs and the Buffalo Sabres."
+  ) +
+  v2v::theme_v2v()
+
+# Save the chart to a picture file in your figures folder.
+dir.create("figures", showWarnings = FALSE)
+ggsave("figures/command-histogram.png", width = 7, height = 5)
+```
+
+```{=html}
+<!--
+Paste each figure's chunk here, one under the other. Add three lines at the top of each chunk,
+right under its first line, and change them to fit your figure:
+#| label: fig-codes
+#| fig-cap: "Share of posts carrying each code."
+#| fig-alt: "A bar chart. The tallest bar is ..., the shortest is ...."
+The label must start with fig- and each label must be different. In your text, write
+@fig-codes and the rendered paper shows the figure's number, such as "Figure 3.1", as a link.
+Then write one sentence under each figure that says what it shows.
+-->
+```
+
+## Tests of the Research Questions
+
+Reflection of RQ1 and RQ2 is that they were difficult to run tests across two differently collect RDS tables (interview_responses and x_replies_data) Meaning making specific testable connections. However, two tests could be to answer RQ3 in the comparison of the two NHL markets. These tests also look at how the responses from players bodily and verbal addressing related, then separately, how fan connection and command interacted.
+
+RQ1
+
+This test ran a Chi-square test with Cramer's V comparing the player bodily and verbal responses between the Toronto Maple Leafs and Buffalo Sabres across all coded responses.
+
+```{r}
+# ---- Chi-square test of independence: cat_a by cat_b ----
+# The observed counts in the form the test reads: one row per value of cat_a, one column
+# per value of cat_b. Name it counts, so the lines below reuse it.
+counts <- xtabs(~ cat_a + cat_b, data = analysis)
+
+# N, the number of messages the test used.
+sum(counts)
+
+# The test, named chi so the lines below reuse it. X-squared is chi-square, df is its degrees
+# of freedom, and p-value is p.
+chi <- chisq.test(counts)
+chi
+
+# The effect size: Cramer's V with its 95% confidence interval. Below 0.1 is negligible, 0.1
+# small, 0.3 medium, and 0.5 or more large.
+cramers_v(counts, adjust = FALSE)
+
+# The counts the test expected if the two were unrelated. Each should be at least 5;
+# a smaller one makes the test unreliable.
+round(chi$expected, 1)
+
+# The standardized residuals: a cell beyond 2 or -2 is what drives the result.
+round(chi$stdres, 2)
+```
+
+```{r}
+# ---- Welch t-test: outcome by group2 ----
+# The size, mean, and standard deviation of each group. The write-up needs all three, and
+# the test below does not print the group sizes. Rows missing either column are dropped
+# first, so n matches the rows the test uses.
+analysis %>%
+  filter(!is.na(outcome), !is.na(group2)) %>%
+  group_by(group2) %>%
+  summarize(n = n(), mean = mean(outcome), sd = sd(outcome))
+
+# The test. t is the test statistic, df is Welch's degrees of freedom (it can have decimals),
+# and p-value is p. The two means print at the bottom, in the order the table above lists
+# the groups.
+t.test(outcome ~ group2, data = analysis)
+
+# The effect size: Cohen's d with its 95% confidence interval. Below 0.2 is negligible, 0.2
+# small, 0.5 medium, and 0.8 or more large.
+cohens_d(outcome ~ group2, data = analysis)
+
+# The 95% confidence interval for the gap between the two means is the line that starts
+# with 95 percent confidence interval in the t.test() output above.
+```
+
+data:  outcome by group2 BODILY AND VERBAL 
+
+t = 0.53123, df = 126.53, p-value = 0.5962 
+
+95 percent confidence interval: 
+
+-0.3694636  0.6406184 
+
+sample estimates: 
+
+mean in group Buffalo mean in group Toronto  
+
+             2.193548              2.057971  
+
+Cohen's d \|        95% CI 
+
+0.09      \| \[-0.25, 0.44\] 
+
+RQ2
+
+This test ran a Chi-square test with Cramer's V comparing the X replies fans made to the Toronto Maple Leafs and Buffalo Sabres' "final score" post. It ran the comparison of command and connection between the Toronto Maple Leafs and Buffalo Sabres fans.
+
+```{r}
+# ---- Chi-square test of independence: cat_a by cat_b ----
+# The observed counts in the form the test reads: one row per value of cat_a, one column
+# per value of cat_b. Name it counts, so the lines below reuse it.
+counts <- xtabs(~ cat_a + cat_b, data = analysis)
+
+# N, the number of messages the test used.
+sum(counts)
+
+# The test, named chi so the lines below reuse it. X-squared is chi-square, df is its degrees
+# of freedom, and p-value is p.
+chi <- chisq.test(counts)
+chi
+
+# The effect size: Cramer's V with its 95% confidence interval. Below 0.1 is negligible, 0.1
+# small, 0.3 medium, and 0.5 or more large.
+cramers_v(counts, adjust = FALSE)
+
+# The counts the test expected if the two were unrelated. Each should be at least 5;
+# a smaller one makes the test unreliable.
+round(chi$expected, 1)
+
+# The standardized residuals: a cell beyond 2 or -2 is what drives the result.
+round(chi$stdres, 2)
+```
+
+```{r}
+# ---- Welch t-test: outcome by group2 ----
+# The size, mean, and standard deviation of each group. The write-up needs all three, and
+# the test below does not print the group sizes. Rows missing either column are dropped
+# first, so n matches the rows the test uses.
+analysis %>%
+  filter(!is.na(outcome), !is.na(group2)) %>%
+  group_by(group2) %>%
+  summarize(n = n(), mean = mean(outcome), sd = sd(outcome))
+
+# The test. t is the test statistic, df is Welch's degrees of freedom (it can have decimals),
+# and p-value is p. The two means print at the bottom, in the order the table above lists
+# the groups.
+t.test(outcome ~ group2, data = analysis)
+
+# The effect size: Cohen's d with its 95% confidence interval. Below 0.2 is negligible, 0.2
+# small, 0.5 medium, and 0.8 or more large.
+cohens_d(outcome ~ group2, data = analysis)
+
+# The 95% confidence interval for the gap between the two means is the line that starts
+# with 95 percent confidence interval in the t.test() output above.
+```
+
+data:  outcome by group2 CONNECTION AND COMMAND 
+
+t = -0.41305, df = 146.94, p-value = 0.6802 
+
+95 percent confidence interval: 
+
+-0.2731598  0.1787153 
+
+sample estimates: 
+
+mean in group Buffalo mean in group Toronto  
+
+             2.277778              2.325000  
+
+Cohen's d \|        95% CI 
+
+------------------------- 
+
+-0.07     \| \[-0.39, 0.25\]
+
+```{r}
+# ---- Power analysis: the sample size your design needs ----
+# How many messages per group would it take to detect your effect? pwr.t.test() answers that for
+# a two-group t-test. Give it three of the four quantities and it solves for the one you leave
+# out; n is left out here, so it returns the sample size needed in each group.
+library(pwr)
+
+pwr.t.test(
+  d = 0.5,              # the effect size you want to be able to detect (0.5 is a medium Cohen's d)
+  sig.level = 0.05,     # alpha: the false-positive rate you will accept
+  power = 0.80,         # the chance of finding the effect if it is real (the 80% convention)
+  type = "two.sample"   # two independent groups, the same shape as your Welch t-test
+)
+```
+
+RQ3
+
+Research Question 3 looked the comparison of teams from the prior run tests to evaluate if there were differences in how players responded and how deep the connection/command was between Toronto and Buffalo players/fans.
+
+```{=html}
+<!--
+Give each research question or hypothesis its own short heading here, such as  ### H1 .
+Under each one, paste the chunks that run its test, its effect size with the confidence
+interval, and its power. Then write the result as a sentence with its numbers. The model
+sentences are in the "Write it up" boxes of Chapter 13:
+https://aura-lab.siue.edu/v2v/chapters/chapter13.html
+-->
+```

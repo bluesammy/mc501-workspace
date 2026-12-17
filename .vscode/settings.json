@@ -18,7 +18,7 @@
     "editor.wordWrap": "on"
   },
 
-  "r.bracketedPaste": true,
+  "r.bracketedPaste": false,
 
   // 2026-08-29: install-r.qmd tells students to install httpgd and promises plots
   // render in a VS Code panel, but the httpgd viewer is OFF by default -- it needs

@@ -1,0 +1,23 @@
+# Abstract {.unnumbered}
+
+This study examines both sides of a parasocial interaction within the professional setting of a sports team's own posted media. The study looks at two different types of media to examine both the media "personality," which is the professional athlete in this case, and the mass audience that relates to the personality, which are the fans. The data is split between two different teams. One team ranks within the top of the league in population and revenue generated, and the other ranks near the bottom. The study looks through a parasocial interaction theory lens to identify different behaviors by the "personality" and mass audience. This data was collected during a 20-day period in October during the 2026-27 NHL season. It held 19 different post-game interviews, 19 team "final score posts," and included 152 replies to those posts from fans.  The study's goal is to spot similarities and differences between the two teams' media and better understand sports parasocial interactions through media. 
+
+```{=html}
+<!--
+WHAT GOES HERE (Abstract and references row, 15 points, shared with references.qmd)
+
+Write this part last, after the other sections are done.
+
+- 150 to 250 words, in one paragraph, under the Abstract heading above.
+- Four parts: your question, your method, your main finding, and what it means.
+- Then, on its own line below the abstract, name your citation and reporting style in one
+  sentence, for example: References and statistics follow APA 7th edition.
+  Any one style is fine (APA 7 is one option); use it the same way throughout.
+
+Also change two lines in _quarto.yml (the file at the top of this folder):
+title: "Your White Paper's Title"  and  author: "Your Name".
+
+These gray notes between the arrow marks never show in your paper. Delete them when you are
+done, or leave them: they cost nothing.
+-->
+```

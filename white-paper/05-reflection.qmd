@@ -1,0 +1,20 @@
+# Reflection {.unnumbered}
+
+There several elements of this study that proved challenging and pushed me to my breaking point throughout the semester. The number one challenge of this class was my prior knowledge and a self-realization that research was never my strongest skill-set. I knew beforehand that I am more suited for practical, hands-on style of work and that research would be a challenge for me. I also felt that my one ACS Research Methods class, gave me good surface level information, but did not ultimately prepare me for this type of level research overall. I believe I adapted but this issue was definitely a challenge. I would also add that learning R on top of everything proved relatively difficult. I think hasn't been until really building this White Paper that I've begun to fully understand the VS Code and R, which added to the difficulty level.
+
+In terms of fulfilling the actual research, the most challenging part is establishing the initial variables and groundwork for the study. I think this process alone could take a solid semester time frame to thoroughly and correctly plan out proper and impactful research. I thought I did a relatively decent job, for my first real research project, but I definitely realized way into the semester some over-complications or too weak areas of my study. I think this goes to show why the early stages of planning are so important and some of the most difficult. We obviously worked on a very strict time budget, which made this challenge to iron out issues as we went along. However, I thought this was a good challenge because it proved more useful to have to adapt within our short time frame.
+
+The main thing my data cannot answer is that player responses are directly linked to the level of connection or command from fan parasocial interactions. It does reflect the comparison between two very different NHL hockey teams in how players respond and how deep fan parasocial interactions can be. I think my study only opens the can of worms for future researchers to look more into the relationship between a media "personality" that is obligated to be a part of an organizations media, and the parasocial interactions from the mass audience consuming that media.
+
+A second study would look more simplified if I were to take a second crack at this. The goal would be to re-design the study in a similar fashion, looking for bodily and verbal responses in comparison to connection and command depth. I think a second study would be beneficial to focus on one team, in the NHL or elsewhere, and look at the entire season overall. I also think a secondary benefit would be for the next attempt to only focus on one media platform, such as YouTube. This would better reflect fans interacting directly with media that hosted the player and their responses and could more conclusively make a relationship between the player responses and the fan parasocial interactions.
+
+```{=html}
+<!--
+WHAT GOES HERE (Reflection row, 10 points)
+
+One paragraph that names all three:
+- what proved harder than you expected,
+- what your data could not answer,
+- what a second attempt would change.
+-->
+```

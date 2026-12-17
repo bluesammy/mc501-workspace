@@ -1,0 +1,51 @@
+# Discussion
+
+```{=html}
+<!--
+WHAT GOES HERE (Discussion row, 40 points)
+
+Now say what the results mean. The rubric looks for each heading below.
+-->
+```
+
+## The Findings and the Theory
+
+Sports and media share a dynamic and vast relationship that entails many different interactions and purposes. This study examines the facet of that relationship and how teams, players, and fans interact through media. The study takes up two teams' content and the response to that content in a half-month timeframe. Professional athletes have celebrity-level social stature and because of the presences they have on their team's media; fans seek the most direct interaction with them. PSI introduces the key concepts of dynamic encounters through non-face-to-face mediums. Horton & Wohl (1956) focused primarily on television and radio, but their main takeaway was that media personalities influence the mass audience's engagement with them. Hartmann & Goldhoorn (2011) introduced practices that media personalities use to draw parasocial engagement from their audiences. 
+
+This study should make impact for the NHL and other professional sports leagues to see how their teams' media can put their athletes in a position to create "personality" that fans may seek interaction with because of their behaviors both verbally and non-verbally. The study should help show athletes the types of behaviors they may be unaware of that fans could be drawn towards their responses in media settings they are required to participate in. This study may show differences in franchises within one league. Even if there is no significant differences, the study presents important questions about media inspiring parasocial interaction with athletes that don't necessarily consider athletes' obligation to participate. Other studies look at desired participation in media that inspires parasocial interaction, but not many studies consider media that athletes are obligated to participate in. The study only observers a small quantity of data from the 2026-27 season. The likelihood of making a significant finding is rather low, which is a limitation of the study. Despite this setback, the study hopes to incite future research into media published by professional sports teams. 
+
+The study also strives to add further research into parasocial interaction. The goal is to build off of the behaviors of both the media personality and the response from the mass audience to that personality. The study focuses on a personality that is required to participate in media presences where they may not even see themselves as influential to the parasocial interactions. This study hopes to fill the gaps in areas where the media personality is not self-subjecting themselves to interaction in the medium that is being posted. Other studies mentioned in the Literature Review looked at athletes that published content not related to their profession and not required to be shared. This study examines athletes responding to their own performance within their profession. This is important because along with the evaluation of the personality, this study looks at the response of mass fan audience. The study assumes there are pre-existing connections for fans to seek interaction established by other theories such as SIT and IFT; however, this study digs into the connection fans have to the athletes and the depth of interaction, to a parasocial level, they will go to in order to show their membership to the group fanbase. 
+
+This study adds valuable information to media studies and for media sports professionals. Without even considering the concept, the study takes into account to types of media professionals. Journalists are the ones asking questions to the professional athletes in search of providing access of information to their audiences, while the team's media professionals create media to help build relationships with a positive view of the team for their fans. The study really only scratches the surface of the impact a media professional's perspective can have. The focus of the study looked at athletes in a media personality role that they may not have ultimately have chosen. There are many athletes who respond to this with a negative or closed off bodily and verbal responses, but oftentimes fans will only feel more connected to players like this. An example in the NBA would be Nikola Jokić, who is notorious for simplified and almost annoyed answers. This would have been an extreme case in the study, and could prompt it's own study into players that reject media response norms for, but still retain fan attachment through parasocial interactions. 
+
+```{=html}
+<!--
+Write here: what the findings mean within the theoretical literature. Which lens, yours or the
+rival, do they fit better, and where?
+-->
+```
+
+## Significance and Size
+
+Neither of my tests were able to produce significant finds with both being over 0.05 (Bodily/Verbal p = .596 AND Connection/Verbal p = .68). Both yielded negligible effect sizes as well (Bodily/Verbal d = 0.09 AND Connection/Verbal d = 0.07). Overall the impact of the study was completely negligible and would require major reworking. No significance or valuable connection can be made to players interview responses and fans parasocial X replies to team posts based on the results of this study.
+
+```{=html}
+<!--
+Write here: whether each result was statistically significant, and, separately, how big the
+effect is in practice. Describe each effect size accurately: a small effect is small, even
+when p is below .05.
+-->
+```
+
+## Limits
+
+Some limitations of this study are the limited timeframe to complete the research and the limited amount of time the data was collected from. Logically, overview of an entire season would provide better insight into the level of interactions between fans and athletes throughout the course of the season for the professional league. Another specific limitation may be the cross examination of different media platforms. Due to the fact that teams publish different types of content on different platforms, this study relied on two different media platforms to be able to examine athletes "personality" behaviors and also examine fan parasocial interaction reactions to fans. Logistically, data collected from the same platform would provide the best comparison of personality behaviors and fan parasocial interactions. Lastly, it is important to consider that the two different NHL teams go about creating and posting their media, which should go into consideration for future research. If I was to conduct the research or if someone were to pick up the mantel for further research, one should simplify this study in an attempt to find more conclusive results. Rather than focus on a comparison of teams, it may be more beneficial to examine one team, in one media platform for the duration of an entire season. This could be applied to any sport or specific level of sport, so long as the team creates the media and the athletes are required to participate in it. The study was also conducted in a single-coder process. This puts the findings reliability at risk without having a second-coder involved.
+
+```{=html}
+<!--
+Write here: the study's limits, stated honestly. Include:
+- the single-coder design: one person coded every case,
+- the second-coder counterfactual: what a second coder would have added, and which finding
+  is most at risk without one.
+-->
+```
